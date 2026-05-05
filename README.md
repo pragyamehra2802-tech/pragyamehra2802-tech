@@ -2,9 +2,6 @@
 
 ###📊 Data Analyst | Growth & Marketing Analytics
 I’m a data enthusiast dedicated to finding the "why" behind the numbers. I specialize in building end-to-end analytical solutions—from cleaning messy datasets with Python to crafting interactive stories in Power BI.
-<!--
-**pragyamehra2802-tech/pragyamehra2802-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 ###### 🛠️ My Data Toolkit
 - **Languages:** Python (Pandas, NumPy, Matplotlib), SQL (MySQL, PostgreSQL)
 - **Visualization:** Power BI, Tableau, Excel (Advanced)
@@ -20,4 +17,8 @@ I’m a data enthusiast dedicated to finding the "why" behind the numbers. I spe
 - ✍️ [Portfolio/Blog](Your-Link-Here)
 
 *"The goal is to turn data into information, and information into insight."*
+<!--
+**pragyamehra2802-tech/pragyamehra2802-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+
 -->
